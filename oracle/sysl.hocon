@@ -4,5 +4,5 @@ package { name = "slapack-oracle", version = "0.0.1", sysl = "0.10.0" }
 optimization = "2"
 dependencies {
   slapack { workspace = true }
-  lapack { git = "github.com/sysl-lang/lapack", version = "0.1.1" }
+  lapack { git = "github.com/sysl-lang/lapack", version = "0.1.3" }
 }
